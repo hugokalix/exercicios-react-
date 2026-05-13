@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.container {
+  width: 100vw;
+  min-height: 100vh;
+  /* Essa linha faz a cor de fundo mudar suavemente, sem piscar seco na tela */
+  transition: background 0.3s;
+}
+
+/* Fundo geral da página no Tema Claro (mantive a sua cor original!) */
+.container.light {
+  background: #ced8ff;
+}
+
+/* Fundo geral da página no Tema Escuro */
+.container.dark {
+  background: #141414;
+  /* Um tom de cinza bem escuro para contrastar */
+}
